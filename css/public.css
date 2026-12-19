@@ -1,0 +1,79 @@
+/* PUP LearnIQ – public pages (landing + sign in / create account).
+   Load AFTER custom.css. Reuses the same tokens: --pup-maroon, --pup-ink, etc. */
+
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Buttons that sit on a maroon background */
+.btn-on-maroon{
+  --bs-btn-color:#8B1E2D;--bs-btn-bg:#fff;--bs-btn-border-color:#fff;
+  --bs-btn-hover-color:#731825;--bs-btn-hover-bg:#F9EEEF;--bs-btn-hover-border-color:#F9EEEF;
+  --bs-btn-active-color:#5F121E;--bs-btn-active-bg:#F3DDE0;--bs-btn-active-border-color:#F3DDE0;
+  --bs-btn-focus-shadow-rgb:255,255,255;
+}
+.btn-outline-on-maroon{
+  --bs-btn-color:#fff;--bs-btn-bg:transparent;--bs-btn-border-color:rgba(255,255,255,.6);
+  --bs-btn-hover-color:#8B1E2D;--bs-btn-hover-bg:#fff;--bs-btn-hover-border-color:#fff;
+  --bs-btn-active-color:#8B1E2D;--bs-btn-active-bg:#F3DDE0;--bs-btn-active-border-color:#F3DDE0;
+  --bs-btn-focus-shadow-rgb:255,255,255;
+}
+
+/* ---------- Landing ---------- */
+.hero{background:var(--pup-maroon);color:#fff}
+.hero h1{
+  font-weight:800;letter-spacing:-.02em;line-height:1.08;
+  font-size:clamp(2.25rem,5.2vw,3.6rem);max-width:15ch;
+}
+.hero .hero-lead{color:rgba(255,255,255,.88);font-size:1.125rem;line-height:1.6;max-width:44ch}
+.hero .card{color:var(--pup-ink)}
+.hero .hero-note{color:rgba(255,255,255,.75)}
+
+.preview-stack{display:flex;flex-direction:column;gap:1rem}
+@media (min-width:992px){
+  .preview-stack>.card:nth-child(2){margin-left:2.5rem}
+}
+
+.feature-link{font-weight:700;font-size:.875rem;color:var(--pup-maroon);text-decoration:none}
+.feature-link:hover{text-decoration:underline}
+
+.principle{background:#fff}
+.cta-band{background:var(--pup-maroon);color:#fff}
+
+.site-footer a{color:var(--pup-muted);text-decoration:none}
+.site-footer a:hover{color:var(--pup-maroon);text-decoration:underline}
+
+/* ---------- Sign in / Create account ---------- */
+.auth-aside{background:var(--pup-maroon);color:#fff}
+.auth-aside .brand{color:#fff;font-weight:800;font-size:1.25rem;text-decoration:none}
+.auth-aside h2{font-weight:800;letter-spacing:-.015em;line-height:1.15;font-size:clamp(1.75rem,3vw,2.5rem);max-width:16ch}
+.auth-aside p{color:rgba(255,255,255,.86);max-width:36ch;line-height:1.6}
+.auth-aside .rule{width:56px;height:6px;border-radius:3px;background:#C9962B}
+
+.auth-card{width:100%;max-width:460px}
+.auth-card .nav-underline{--bs-nav-underline-gap:1.5rem}
+.auth-card .tab-pane h1{font-weight:800;letter-spacing:-.01em}
+
+.auth-form .form-label{font-weight:700;font-size:.875rem;margin-bottom:.4rem}
+.auth-form .form-control-pill{padding-right:1.25rem}
+.auth-form .form-control-pill:focus{border-color:var(--pup-maroon);box-shadow:0 0 0 .25rem rgba(139,30,45,.15)}
+/* Use our own error text instead of Bootstrap's validation icons */
+.auth-form .form-control.is-invalid{background-image:none;border-color:#B3261E}
+.auth-form .form-control.is-invalid:focus{box-shadow:0 0 0 .25rem rgba(179,38,30,.15)}
+.auth-form .invalid-feedback{color:#8A1D17;font-weight:600;font-size:.8125rem}
+
+.password-wrap{position:relative}
+.auth-form .password-wrap .form-control-pill{padding-right:5.25rem}
+.password-toggle{
+  position:absolute;right:.5rem;top:50%;transform:translateY(-50%);
+  border:0;background:transparent;color:var(--pup-maroon);
+  font-weight:700;font-size:.8125rem;border-radius:999px;padding:.35rem .75rem;min-height:36px;
+}
+.password-toggle:hover{background:#F9EEEF}
+.password-toggle:focus-visible{outline:2px solid var(--pup-maroon);outline-offset:1px}
+
+/* Role picker (radio buttons styled as pills) */
+.btn-check:checked+.btn-outline-pup{border-color:var(--pup-maroon);box-shadow:inset 0 0 0 1px var(--pup-maroon)}
+.btn-check:focus-visible+.btn-outline-pup{outline:2px solid var(--pup-maroon);outline-offset:2px}
+
+.link-pup{color:var(--pup-maroon);font-weight:700;text-decoration:none;background:none;border:0;padding:0}
+.link-pup:hover{text-decoration:underline}

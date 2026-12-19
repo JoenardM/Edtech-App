@@ -1,0 +1,92 @@
+/* PUP LearnIQ – theme layer on top of Bootstrap 5.3 */
+:root{
+  --pup-maroon:#8B1E2D;
+  --pup-maroon-dark:#731825;
+  --pup-ink:#201A1B;
+  --pup-muted:#5C5657;
+  --pup-line:#EBE4E1;
+  --bs-primary:#8B1E2D;
+  --bs-primary-rgb:139,30,45;
+  --bs-body-bg:#F7F4F2;
+  --bs-body-color:#201A1B;
+  --bs-body-font-family:'Plus Jakarta Sans',system-ui,sans-serif;
+  --bs-secondary-color:#5C5657;
+  --bs-border-color:#EBE4E1;
+  --bs-link-color:#8B1E2D;
+}
+body{font-weight:500}
+
+/* Buttons */
+.btn{--bs-btn-font-weight:700;--bs-btn-font-size:.875rem;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.btn-primary{
+  --bs-btn-bg:#8B1E2D;--bs-btn-border-color:#8B1E2D;
+  --bs-btn-hover-bg:#731825;--bs-btn-hover-border-color:#731825;
+  --bs-btn-active-bg:#5F121E;--bs-btn-active-border-color:#5F121E;
+  --bs-btn-focus-shadow-rgb:139,30,45;
+}
+.btn-outline-pup{
+  --bs-btn-color:#8B1E2D;--bs-btn-bg:#fff;--bs-btn-border-color:#D9CFCB;
+  --bs-btn-hover-color:#8B1E2D;--bs-btn-hover-bg:#F9EEEF;--bs-btn-hover-border-color:#D9CFCB;
+  --bs-btn-active-color:#8B1E2D;--bs-btn-active-bg:#F3DDE0;--bs-btn-active-border-color:#D9CFCB;
+  --bs-btn-focus-shadow-rgb:139,30,45;
+}
+
+/* Navbar + tabs */
+.navbar{min-height:64px}
+.navbar-brand{font-weight:800;font-size:1.25rem;color:var(--pup-maroon)!important}
+.nav-underline{
+  --bs-nav-underline-gap:1.75rem;
+  --bs-nav-underline-border-width:3px;
+  --bs-nav-underline-link-active-color:#8B1E2D;
+  --bs-nav-link-color:#6E6264;
+  --bs-nav-link-hover-color:#8B1E2D;
+  --bs-nav-link-font-weight:600;
+  --bs-nav-link-font-size:.875rem;
+}
+.nav-underline .nav-link{padding-top:1rem;padding-bottom:1rem}
+
+/* Avatar */
+.avatar{width:36px;height:36px;border-radius:50%;background:var(--pup-maroon);color:#fff;
+  font-weight:700;font-size:.8rem;display:inline-flex;align-items:center;justify-content:center;flex:none}
+
+/* Cards */
+.card{--bs-card-bg:#fff;--bs-card-border-width:1px;--bs-card-border-color:#D9CEC9;
+  --bs-card-border-radius:20px;--bs-card-inner-border-radius:19px;
+  box-shadow:0 1px 2px rgba(60,30,30,.08),0 6px 16px rgba(60,30,30,.07)}
+.card-accent{border-left:6px solid #C9962B!important}
+.course-head{color:#fff;min-height:104px}
+.course-1{background:#8B1E2D}.course-2{background:#1F6F6B}
+.course-3{background:#3B4A9E}.course-4{background:#B07A12}
+.dropdown-menu{--bs-dropdown-bg:#fff;--bs-dropdown-border-color:#D9CEC9}
+.modal{--bs-modal-bg:#fff}
+a.card-link-wrap{text-decoration:none;color:inherit;display:block;height:100%}
+a.card-link-wrap:hover .card{transform:translateY(-2px);transition:transform .15s}
+
+/* Status chips (Bootstrap badges, themed) */
+.badge{--bs-badge-padding-x:.75rem;--bs-badge-padding-y:.4rem;--bs-badge-font-size:.75rem;--bs-badge-font-weight:700}
+.badge-neutral{background:#F1ECEA;color:#201A1B;border:1px solid #DDD3CF}
+.badge-ok{background:#DDF1EA;color:#1E5C40}
+.badge-watch{background:#FBF0D5;color:#7A5600}
+.badge-risk{background:#FBE3E1;color:#8A1D17}
+
+/* AI suggestion box */
+.ai-box{background:#F9EEEF;border-radius:16px;padding:1rem;font-size:.875rem;line-height:1.55}
+
+/* Form + table */
+.form-control-pill{border-radius:999px;min-height:48px;padding:0 1.25rem;border-color:#C9BDB8;background-color:#fff}
+.table{--bs-table-bg:transparent;font-size:.875rem}
+.table thead th{background:#FBF8F6;color:var(--pup-muted);font-weight:600;padding:1rem .75rem}
+.table td,.table th{padding:1rem .75rem;vertical-align:middle;border-color:#EFE8E5}
+.table td:first-child,.table th:first-child{padding-left:1.25rem}
+.attach{background:#fff;border:1.5px solid #C9BDB8;border-radius:12px;padding:.75rem 1rem;font-size:.875rem;font-weight:600}
+
+/* Account menu (Your classes / Sign out): compact, aligned under the avatar */
+.navbar .dropdown-menu{
+  --bs-dropdown-border-radius:14px;--bs-dropdown-padding-x:6px;--bs-dropdown-padding-y:6px;
+  --bs-dropdown-min-width:0;--bs-dropdown-divider-margin-y:4px;
+  --bs-dropdown-link-hover-bg:#F7F3F1;--bs-dropdown-link-active-bg:#F3DDE0;--bs-dropdown-link-active-color:#201A1B;
+  min-width:0;width:max-content;max-width:calc(100vw - 24px);
+  border-radius:14px;padding:6px;margin-top:8px!important;
+}
+.navbar .dropdown-menu .dropdown-item{display:block;padding:8px 14px;border-radius:10px;font-size:.9rem;font-weight:600;white-space:nowrap}
+.navbar .dropdown-menu .dropdown-divider{margin:4px 6px;border-color:#E6DFDC}
